@@ -1,0 +1,15 @@
+# Gno toolchain: prebuilt binaries + v1.8.0 source tree (GNOROOT).
+# Local development only — hundreds of MB, never committed.
+tooling/
+
+# Key material — NEVER commit. Holds the testnet-only dev keys.
+keybase/
+
+# Secrets and local environment
+.env
+.env.*
+*.key
+*.pem
+
+# Runtime logs (RPC shim, gnodev)
+*.log
