@@ -5,8 +5,8 @@
 > [`gno.land/r/g1v455vl5wghnj96cpzfp43fz5t6hjpuyeflqsf8/iwora`](https://onyx.testnets.gno.land/r/g1v455vl5wghnj96cpzfp43fz5t6hjpuyeflqsf8/iwora)
 > (addpkg tx `X9kDDn8f71R6eYD+JuuAiA+12XHkZj0saCHw3+Y7M4M=`, height
 > 1657729). Home and Collector's Notebook pages verified unauthenticated
-> on the public gnoweb, and one full demo circle round (3 members,
-> contributions, payout) has been run on-chain — see "Live demo circle"
+> on the public gnoweb, and a full demo circle season (3 members ×
+> 3 rounds, every payout) has been run on-chain — see "Live demo circle"
 > below. Testnet only; the GNOT involved has no real-world value.
 
 **Iwora** (from *ìwé*, Yoruba for "book", with the *-ora* finish) is an
@@ -153,12 +153,13 @@ Circle #1 "Iwora Demo Circle" — 3 members, 10 GNOT contribution:
   `g1q4dry65vc0kdyym2uklrzccusr4frcx99w7a2j` and
   `g1xxcunp0e6dr360ch7d4xsg8uffqhsaxxru77g0` (testnet-only keys
   created for this demo; funded 20 GNOT each from the dev key).
-- All three contributed 10 GNOT; `Payout` released the 30 GNOT pot
-  to member #1 (the creator, first in the locked payout order).
-- The notebook page (link above) shows the Round 1 payout in its
-  history, season totals of 30 GNOT contributed / 30 GNOT paid out,
-  and Round 2 open with member #2 next. Full tx hashes are in the
-  project deployment record.
+- All three contributed 10 GNOT per round for all 3 rounds; each
+  `Payout` released the 30 GNOT pot to the member whose turn it was —
+  member #1 in Round 1, member #2 in Round 2, member #3 in Round 3.
+- The notebook page (link above) shows the completed season: status
+  **completed**, season totals of 90 GNOT contributed / 90 GNOT paid
+  out, and the full payout history. Full tx hashes are in the project
+  deployment record.
 
 ## Hackathon
 
